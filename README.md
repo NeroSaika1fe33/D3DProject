@@ -1,1 +1,1 @@
-A simple renderer by DirectX12 API.
+A simple rasterizer by DirectX12 API.
